@@ -1,0 +1,30 @@
+@import "tailwindcss"; 
+
+/* Theme helpers */
+:root {
+  --brand-red: #E11D48;
+  --site-bg: #f2f8ff; /* AliceBlue-ish off-white */
+}
+
+/* page bg helper */
+.bg-siteAlice { background-color: var(--site-bg); }
+
+/* general card hover */
+.card-hover {
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* primary button */
+.btn-primary {
+  background-color: var(--brand-red);
+  color: #fff;
+  transition: transform .14s ease, box-shadow .14s ease;
+}
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(225,29,72,0.15); }
+
+/* focus ring (accessible) */
+:focus { outline: 3px solid rgba(225,29,72,0.12); outline-offset: 2px; }
